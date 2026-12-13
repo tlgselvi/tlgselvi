@@ -1,4 +1,4 @@
-﻿<div align="center">
+<div align="center">
 
 # Tolga Selvi
 
@@ -50,7 +50,7 @@ flowchart LR
 | **DESE OS Platform** | Multi-tenant SaaS core — CRM, field operations, finance, stock/RFQ, customer portal | Rust, SQLx, PostgreSQL 17 (RLS), Next.js, TypeScript |
 | **DESE Harness** | Deterministic policy & budget shield, multi-provider AI orchestration, MCP runtime | Rust, TypeScript, MCP |
 | **DESE Harness Android** | Mobile companion & real-time voice interface for field teams | Kotlin, Android SDK |
-| **DESE Public Assets** | Open brand media and visual assets (`tlgselvi/dese-public`) | Public CDN / Media |
+| **DESE Brain** | Institutional memory graph, runbooks, architecture records & audit trails | Local-First Knowledge Engine |
 
 ---
 
